@@ -2,7 +2,7 @@
 Simulasi jaringan bertema cloud computing: dua site (kantor pusat dan cabang) terhubung ke data center cloud lewat VPN, dengan firewall, zona DMZ.
 
 ## Tools
-Simulasi ini dijalankan menggunakan aplikasi Cisco Packet Tracer 9.0
+Simulasi ini dijalankan menggunakan aplikasi Cisco Packet Tracer 9.0 (https://www.netacad.com/cisco-packet-tracer)
 
 ## Topologi
 Berikut adalah topologinya:
@@ -28,6 +28,12 @@ Berikut adalah topologinya:
 
 ## Pengujian yang dilakukan
   * PC BR akses web melalui alamat IP
+    ![PC BR akses web](images/PC%20BR%20akses%20web.png)
+
   * PC HQ akses web melalui nama domain
+    ![PC HQ akses web](images/PC%20HQ%20akses%20web.png)
+
   * PC HQ tidak bisa mengakses App-DB
+    
   * PC BR ping PC HQ
+    ![PC BR ping PC HQ](images/PC%20BR%20ping%20PC%20HQ.png)
