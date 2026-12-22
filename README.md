@@ -11,12 +11,24 @@ Berikut adalah topologinya:
 ## Perangkat
 | Peran | Perangkat |
 |---|---|
-| ... | ... |
+| Router site dan cloud edge | 1941 |
+| Router ISP | 2911 |
+| Firewall | ASA 5506X |
+| Switch | 2960 |
+| Server | Web, DNS, App-DB |
 
 ## Pengalamatan
 | Jaringan | Subnet |
 |---|---|
-| ... | ... |
+| LAN site HQ | 192.168.10.0/24 |
+| LAN site BR | 192.168.20.0/24 |
+| Tunnel HQ | 10.255.1.0/30 |
+| Tunnel BR | 10.255.2.0/30 |
+| CR-EDGE ke ASA | 172.16.0.0/30 |
+| ASA ke LB | 172.16.10.0/29 |
+| DMZ servers | 172.16.11.0/24 |
+| Internal | 172.16.20.0/24 |
+
 
 ## Tech yang digunakan
 ## Alur _traffic_
