@@ -29,8 +29,16 @@ Berikut adalah topologinya:
 | DMZ servers | 172.16.11.0/24 |
 | Internal | 172.16.20.0/24 |
 
+## _Tech_ yang digunakan
+| Teknologi | Keterangan |
+|---|---|
+| OSPF | Rute |
+| GRE | Rute |
+| IPsec | Rute |
+| ASA + DMZ | Rute |
+| ACL | Rute |
+| NTP, Syslog, SSH | Rute |
 
-## Tech yang digunakan
 ## Alur _traffic_
 ### 1. Akses web dari PC (HQ ke web server)
 ![Akses web dari PC](images/Akses%20web%20dari%20PC.jpg)
