@@ -1,5 +1,5 @@
 ## net-cloud
-Simulasi jaringan bertema cloud computing: dua site (kantor pusat dan cabang) terhubung ke data center cloud lewat VPN, dengan firewall, zona DMZ.
+Simulasi jaringan cloud computing dengan skema dua site (kantor pusat dan cabang) yang terhubung ke data center cloud melalui VPN, dengan firewall dan zona DMZ.
 
 ## Alat
 Simulasi ini dijalankan menggunakan aplikasi Cisco Packet Tracer 9.0 (https://www.netacad.com/cisco-packet-tracer)
