@@ -1,19 +1,19 @@
 ## net-cloud
 Simulasi jaringan bertema cloud computing: dua site (kantor pusat dan cabang) terhubung ke data center cloud lewat VPN, dengan firewall, zona DMZ.
 
-## Tools
+## Alat
 Simulasi ini dijalankan menggunakan aplikasi Cisco Packet Tracer 9.0 (https://www.netacad.com/cisco-packet-tracer)
 
 ## Topologi
 Berikut adalah topologinya:
 ![Topologi](images/topologi.png)
 
-## Device
+## Perangkat
 | Peran | Perangkat |
 |---|---|
 | ... | ... |
 
-## Addressing
+## Pengalamatan
 | Jaringan | Subnet |
 |---|---|
 | ... | ... |
@@ -37,3 +37,5 @@ Berikut adalah topologinya:
     
   * PC BR ping PC HQ
     ![PC BR ping PC HQ](images/PC%20BR%20ping%20PC%20HQ.png)
+
+## Kendala
