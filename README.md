@@ -62,6 +62,7 @@ Paket dari PC-A1 melewati tunnel 1 menuju CR-EDGE (di atas jalur ISP 1 – ISP 3
     ![PC HQ akses web](images/PC%20HQ%20akses%20web.png)
 
   * PC HQ tidak bisa mengakses App-DB
+    ![PC akses DB](images/Akses%20DB.png)
     
   * PC BR ping PC HQ
     ![PC BR ping PC HQ](images/PC%20BR%20ping%20PC%20HQ.png)
