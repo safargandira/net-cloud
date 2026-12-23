@@ -1,5 +1,5 @@
 ## net-cloud
-Simulasi jaringan cloud computing dengan skema dua site (kantor pusat dan cabang) yang terhubung ke data center cloud melalui VPN, dengan firewall dan zona DMZ.
+Simulasi jaringan _cloud computing_ dengan skema dua _site_ (kantor pusat dan cabang) yang terhubung ke _data center cloud_ melalui VPN, dengan _firewall_ dan zona DMZ.
 
 ## Alat
 Simulasi ini dijalankan menggunakan aplikasi Cisco Packet Tracer 9.0 (https://www.netacad.com/cisco-packet-tracer)
@@ -59,3 +59,9 @@ Berikut adalah topologinya:
     ![PC BR ping PC HQ](images/PC%20BR%20ping%20PC%20HQ.png)
 
 ## Kendala
+| Teknologi | Keterangan |
+|---|---|
+| _Load Balancer_ dengan NAT rotary di LB | _Command_ ditolak, sehingga LB hanya sebagai _gateway_ DMZ |
+| DNS round robin | Hanya mengembalikan _record_ yang terakhir didaftarkan |
+| Log dari ASA ke Syslog server | _Command_ **_logging_** ditolak, aktifitas _firewall_ dipantau dari _hit count_ di **show access-list** |
+
