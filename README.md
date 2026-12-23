@@ -32,12 +32,17 @@ Berikut adalah topologinya:
 ## _Tech_ yang digunakan
 | Teknologi | Keterangan |
 |---|---|
-| OSPF | Rute |
-| GRE | Rute |
-| IPsec | Rute |
-| ASA + DMZ | Rute |
-| ACL | Rute |
-| NTP, Syslog, SSH | Rute |
+| OSPF | Router saling memberi tahu jaringan yang bisa dijangkau. |
+| GRE | Membungkus paket ke dalam paket. |
+| IPsec | Mengenkripsi paket GRE. |
+| ASA + DMZ | Mengatur _traffic_ berdasarkan aturan zona, DMZ yaitu zona yang memungkinkan akses terhadap server dari luar. |
+| ACL | Daftar aturan _traffic_. |
+| NTP | Layanan jam. |
+| Syslog | Layanan mengumpulkan pesan kejadian dari banyak perangkat ke satu tempat. |
+| SNMP | Membaca informasi perangkat dari jauh. |
+| DNS | Mengubah nama host menjadi alamat IP. |
+| SSH | Koneksi ke router jarak jauh. |
+| DHCP | Layanan membagi alamat IP ke perangkat yang tersambung. |
 
 ## Alur _traffic_
 ### 1. Akses web dari PC (HQ ke web server)
