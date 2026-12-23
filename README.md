@@ -48,9 +48,11 @@ Berikut adalah topologinya:
 ## Alur _traffic_
 ### 1. Akses web dari PC (HQ ke web server)
 ![Akses web dari PC](images/Akses%20web%20dari%20PC.jpg)
+Saat PC-A1 mengakses web server di DMZ, paket dienkapsulasi dan dienkripsi oleh Router HQ (GRE + IPsec) sebelum melewati jaringan publik (ISP 1 → ISP 3), lalu didekripsi kembali di CR-EDGE. Setelah itu, paket melewati inspeksi ASA Firewall (aturan ACL OUTSIDE_IN) dan diteruskan oleh LB-RTR menuju Web-1 (172.16.11.11).
 
 ### 2. Komunikasi antar site (PC-A1 ke PC-B1)
 ![Komunikasi antar-branch](images/Komunikasi%20antar-branch.jpg)
+Paket dari PC-A1 melewati tunnel 1 menuju CR-EDGE (di atas jalur ISP 1 – ISP 3), lalu diteruskan melalui tunnel 2 menuju Router BR (di atas jalur ISP 3 – ISP 2) hingga sampai ke PC-B1.
 
 ## Pengujian yang dilakukan
   * PC BR akses web melalui alamat IP
