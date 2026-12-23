@@ -73,3 +73,14 @@ Paket dari PC-A1 melewati tunnel 1 menuju CR-EDGE (di atas jalur ISP 1 – ISP 3
 | DNS round robin | Hanya mengembalikan _record_ yang terakhir didaftarkan |
 | Log dari ASA ke Syslog server | _Command_ **_logging_** ditolak, aktifitas _firewall_ dipantau dari _hit count_ di **show access-list** |
 
+## Known Issue & Troubleshooting
+### Akses web gagal setelah file .pkt dibuka ulang
+* Umumnya PC-A langsung bisa mengakses web, sedangkan PC-B gagal—atau sesekali keduanya gagal bersamaan setelah file baru dimuat ulang.
+* Pada simulasi GRE over IPsec di Cisco Packet Tracer, _state_ `crypto map` terkadang _stuck_ saat file `.pkt` dibuka ulang. Karena `CR-EDGE` melayani dua _peer_ IPsec sekaligus pada satu interface (`CMAP 10` untuk `R-HQ` dan `CMAP 20` untuk `R-BR`), simulator biasanya berhasil menaikkan sesi pertama (`R-HQ`) sementara sesi kedua (`R-BR`) tertinggal. Akibatnya, paket GRE terblokir dan _neighbor_ **OSPF Process 2** gagal naik ke status `FULL`.
+* Masuk ke CLI **`R-BR`** lalu lepas dan pasang kembali `crypto map CMAP` pada interface WAN (`GigabitEthernet0/1`) untuk memaksa negosiasi ISAKMP ulang:
+'''text
+configure terminal
+interface GigabitEthernet0/1
+no crypto map CMAP
+crypto map CMAP
+end
