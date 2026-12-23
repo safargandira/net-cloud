@@ -34,7 +34,7 @@ Berikut adalah topologinya:
 |---|---|
 | OSPF | Router saling memberi tahu jaringan yang bisa dijangkau (dipisah menjadi _underlay_ di jalur ISP dan _overlay_ di atas tunnel). |
 | GRE | Membungkus paket ke dalam paket untuk membentuk jalur _tunnel_ antar-site. |
-| IPsec | Mengenkripsi paket GRE (AES-256, SHA-HMAC, DH Group 2) agar trafik aman melewati jaringan publik. |
+| IPsec | Mengenkripsi paket GRE agar trafik aman melewati jaringan publik. |
 | ASA | Mengatur _traffic_ berdasarkan aturan zona (`outside`, `dmz`, `inside`)|
 | DMZ | DMZ yaitu zona yang memungkinkan akses terhadap server dari luar tanpa membuka jaringan internal. |
 | ACL | Daftar aturan _traffic_ untuk menyaring akses masuk dan keluar di firewall maupun penentuan trafik VPN. |
