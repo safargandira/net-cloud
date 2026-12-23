@@ -32,17 +32,18 @@ Berikut adalah topologinya:
 ## _Tech_ yang digunakan
 | Teknologi | Keterangan |
 |---|---|
-| OSPF | Router saling memberi tahu jaringan yang bisa dijangkau. |
-| GRE | Membungkus paket ke dalam paket. |
-| IPsec | Mengenkripsi paket GRE. |
-| ASA + DMZ | Mengatur _traffic_ berdasarkan aturan zona, DMZ yaitu zona yang memungkinkan akses terhadap server dari luar. |
-| ACL | Daftar aturan _traffic_. |
-| NTP | Layanan jam. |
-| Syslog | Layanan mengumpulkan pesan kejadian dari banyak perangkat ke satu tempat. |
-| SNMP | Membaca informasi perangkat dari jauh. |
+| OSPF | Router saling memberi tahu jaringan yang bisa dijangkau (dipisah menjadi _underlay_ di jalur ISP dan _overlay_ di atas tunnel). |
+| GRE | Membungkus paket ke dalam paket untuk membentuk jalur _tunnel_ antar-site. |
+| IPsec | Mengenkripsi paket GRE (AES-256, SHA-HMAC, DH Group 2) agar trafik aman melewati jaringan publik. |
+| ASA | Mengatur _traffic_ berdasarkan aturan zona (`outside`, `dmz`, `inside`)|
+| DMZ | DMZ yaitu zona yang memungkinkan akses terhadap server dari luar tanpa membuka jaringan internal. |
+| ACL | Daftar aturan _traffic_ untuk menyaring akses masuk dan keluar di firewall maupun penentuan trafik VPN. |
+| NTP | Layanan sinkronisasi jam antarperangkat jaringan. |
+| Syslog | Layanan mengumpulkan pesan kejadian (_log_) dari banyak perangkat ke satu tempat terpusat. |
+| SNMP | Membaca informasi dan memantau perangkat jaringan dari jarak jauh. |
 | DNS | Mengubah nama host menjadi alamat IP. |
-| SSH | Koneksi ke router jarak jauh. |
-| DHCP | Layanan membagi alamat IP ke perangkat yang tersambung. |
+| SSH | Koneksi akses manajemen ke router dari jarak jauh secara terenkripsi. |
+| DHCP | Layanan membagi alamat IP, _gateway_, dan DNS secara otomatis ke perangkat klien yang tersambung. |
 
 ## Alur _traffic_
 ### 1. Akses web dari PC (HQ ke web server)
